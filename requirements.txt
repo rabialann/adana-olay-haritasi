@@ -1,5 +1,7 @@
 streamlit
 pandas
 folium
+branca
 streamlit-folium
 geopy
+requests
